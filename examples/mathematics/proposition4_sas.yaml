@@ -1,0 +1,7 @@
+- voice: Congruence is a very important and helpful concept in geometry. Two figures are congruent when one can be placed on top of the other so that they coincide exactly. Side on side, angle on angle, and vertex on vertex.
+- voice: In Euclid's Elements, Book One, the Proposition 4 says
+  animation: show Proposition 4 on screen
+- voice: If one triangle have two sides equal to the two sides of anther triangle respectively, and the angles contained by those equal sides are also equal, the two triangles are congruent
+- voice: their third sides and remaining corresponding angles must be equal as well.
+- voice: This criterion of congurence use two sides and an angle between them, so it is oftern refered as  S-A-S rule.
+  animation: show S-A-S rule on screen, also emphasize the angle between the two sides.
